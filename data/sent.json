@@ -2620,5 +2620,17 @@
     "name": "Divisibility by Eight",
     "rating": 1500,
     "sent_at": "2026-11-28T19:37:49.086740"
+  },
+  {
+    "id": "608-B",
+    "name": "Hamming Distance Sum",
+    "rating": 1500,
+    "sent_at": "2026-11-29T20:00:08.054833"
+  },
+  {
+    "id": "761-C",
+    "name": "Dasha and Password",
+    "rating": 1500,
+    "sent_at": "2026-11-29T20:00:08.054846"
   }
 ]
