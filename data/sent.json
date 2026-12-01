@@ -2632,5 +2632,17 @@
     "name": "Dasha and Password",
     "rating": 1500,
     "sent_at": "2026-11-29T20:00:08.054846"
+  },
+  {
+    "id": "1473-C",
+    "name": "No More Inversions",
+    "rating": 1500,
+    "sent_at": "2026-12-01T01:16:12.411999"
+  },
+  {
+    "id": "1264-A",
+    "name": "Beautiful Regional Contest",
+    "rating": 1500,
+    "sent_at": "2026-12-01T01:16:12.412009"
   }
 ]
