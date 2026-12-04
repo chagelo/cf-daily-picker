@@ -2668,5 +2668,17 @@
     "name": "Hongcow Builds A Nation",
     "rating": 1500,
     "sent_at": "2026-12-03T14:36:20.461139"
+  },
+  {
+    "id": "1753-A2",
+    "name": "Make Nonzero Sum (hard version)",
+    "rating": 1500,
+    "sent_at": "2026-12-04T20:24:35.558826"
+  },
+  {
+    "id": "2003-D1",
+    "name": "Turtle and a MEX Problem (Easy Version)",
+    "rating": 1500,
+    "sent_at": "2026-12-04T20:24:35.558836"
   }
 ]
