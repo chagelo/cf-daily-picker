@@ -2680,5 +2680,17 @@
     "name": "Turtle and a MEX Problem (Easy Version)",
     "rating": 1500,
     "sent_at": "2026-12-04T20:24:35.558836"
+  },
+  {
+    "id": "1651-C",
+    "name": "Fault-tolerant Network",
+    "rating": 1500,
+    "sent_at": "2026-12-05T19:57:45.555293"
+  },
+  {
+    "id": "1659-C",
+    "name": "Line Empire",
+    "rating": 1500,
+    "sent_at": "2026-12-05T19:57:45.555302"
   }
 ]
