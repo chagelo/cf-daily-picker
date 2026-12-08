@@ -2716,5 +2716,17 @@
     "name": "Vasya and String",
     "rating": 1500,
     "sent_at": "2026-12-08T01:25:29.480122"
+  },
+  {
+    "id": "2247-D1",
+    "name": "XOR Sorting (Easy Version)",
+    "rating": 1500,
+    "sent_at": "2026-12-08T23:12:25.562591"
+  },
+  {
+    "id": "496-B",
+    "name": "Secret Combination",
+    "rating": 1500,
+    "sent_at": "2026-12-08T23:12:25.562600"
   }
 ]
