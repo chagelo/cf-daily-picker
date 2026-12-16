@@ -2776,5 +2776,17 @@
     "name": "Even Picture",
     "rating": 1500,
     "sent_at": "2026-12-15T09:36:38.812293"
+  },
+  {
+    "id": "1809-C",
+    "name": "Sum on Subarrays",
+    "rating": 1500,
+    "sent_at": "2026-12-16T05:38:58.821274"
+  },
+  {
+    "id": "1119-C",
+    "name": "Ramesses and Corner Inversion",
+    "rating": 1500,
+    "sent_at": "2026-12-16T05:38:58.821282"
   }
 ]
