@@ -2794,5 +2794,17 @@
     "name": "As for Me, I Like Myself Very Much",
     "rating": 1500,
     "sent_at": "2026-12-29T19:40:46.457887"
+  },
+  {
+    "id": "2278-E",
+    "name": "Swap and Negate",
+    "rating": 1500,
+    "sent_at": "2026-12-31T19:35:17.358765"
+  },
+  {
+    "id": "2248-D",
+    "name": "Good Pair Queries",
+    "rating": 1500,
+    "sent_at": "2026-12-31T19:35:17.358773"
   }
 ]
